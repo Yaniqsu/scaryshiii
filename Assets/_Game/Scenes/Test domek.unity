@@ -12167,7 +12167,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3718958460872585035, guid: 6557e91eefc93b44c836e6ee5832dd02, type: 3}
       propertyPath: propsVisible
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3718958460872585035, guid: 6557e91eefc93b44c836e6ee5832dd02, type: 3}
       propertyPath: buildingVisible
@@ -12215,7 +12215,7 @@ PrefabInstance:
       objectReference: {fileID: 499613656}
     - target: {fileID: 4106793910214831364, guid: 6557e91eefc93b44c836e6ee5832dd02, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4320716432108475979, guid: 6557e91eefc93b44c836e6ee5832dd02, type: 3}
       propertyPath: m_LocalPosition.x
