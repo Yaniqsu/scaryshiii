@@ -390,8 +390,8 @@ MonoBehaviour:
   switchSettingsMigration: 1
   HasSourceProject: 1
   HasPlatforms: 1
-  sourceProjectPath: ../../Users/wierz/Documents/Dark/Dark.fspro
-  sourceBankPath: ../../Users/wierz/Documents/Dark/Build
+  sourceProjectPath: C:/Users/wierz/Documents/Dark/Dark.fspro
+  sourceBankPath: C:/Users/wierz/Documents/Dark/Build
   sourceBankPathUnformatted: 
   BankRefreshCooldown: 5
   ShowBankRefreshWindow: 1

@@ -40,6 +40,38 @@ PrefabInstance:
       propertyPath: m_Name
       value: Mesh
       objectReference: {fileID: 0}
+    - target: {fileID: 5865979438798741012, guid: cab56efc11d37ad44a7e369b5188587d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5865979438798741012, guid: cab56efc11d37ad44a7e369b5188587d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5865979438798741012, guid: cab56efc11d37ad44a7e369b5188587d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 5865979438798741012, guid: cab56efc11d37ad44a7e369b5188587d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 5865979438798741012, guid: cab56efc11d37ad44a7e369b5188587d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 5865979438798741012, guid: cab56efc11d37ad44a7e369b5188587d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 6204989244567184601, guid: cab56efc11d37ad44a7e369b5188587d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6204989244567184601, guid: cab56efc11d37ad44a7e369b5188587d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.8298
+      objectReference: {fileID: 0}
     - target: {fileID: 6363363266176791057, guid: cab56efc11d37ad44a7e369b5188587d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.467
