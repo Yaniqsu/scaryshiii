@@ -113,7 +113,7 @@ MonoBehaviour:
   Path: C:/Users/wierz/Documents/Dark/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639165221200529236
+  lastModified: 639338883401627179
   FileSizes:
   - Name: Desktop
     Value: 1074
@@ -1063,13 +1063,14 @@ MonoBehaviour:
   - {fileID: -8243735268464579074}
   - {fileID: -1909530844097510661}
   - {fileID: -7178704150234522371}
+  - {fileID: 5249476084728052406}
   EditorParameters: []
   MasterBanks:
   - {fileID: -8345793864364497095}
   StringsBanks:
   - {fileID: 3664806186007864205}
   cacheVersion: 131859
-  cacheTime: 639165225004995190
+  cacheTime: 639338886091867098
   SerializableEventsDict:
   - key: event:/Environment/Drawer/Open
     index: 0
@@ -1115,6 +1116,8 @@ MonoBehaviour:
     index: 20
   - key: event:/Player/Character/Stand Up
     index: 21
+  - key: event:/Environment/Torch/Cracking
+    index: 22
 --- !u!114 &59143942693204535
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1332,10 +1335,10 @@ MonoBehaviour:
   Path: C:/Users/wierz/Documents/Dark/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639165221200549176
+  lastModified: 639338883401633768
   FileSizes:
   - Name: Desktop
-    Value: 2308
+    Value: 2352
   Exists: 1
 --- !u!114 &3993166442857722744
 MonoBehaviour:
@@ -1459,6 +1462,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &5249476084728052406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Environment/Torch/Cracking
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Environment/Torch/Cracking
+  Guid:
+    Data1: -551265538
+    Data2: 1113933899
+    Data3: 1855783601
+    Data4: 1856790161
+  Banks:
+  - {fileID: 7812045060202415577}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 815000
 --- !u!114 &5350375753464925770
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1673,10 +1703,10 @@ MonoBehaviour:
   Path: C:/Users/wierz/Documents/Dark/Build/Desktop/Environment.bank
   Name: Environment
   StudioPath: bank:/Environment
-  lastModified: 639164433946630931
+  lastModified: 639338886091867098
   FileSizes:
   - Name: Desktop
-    Value: 873856
+    Value: 8203456
   Exists: 1
 --- !u!114 &7934463641485271367
 MonoBehaviour:
