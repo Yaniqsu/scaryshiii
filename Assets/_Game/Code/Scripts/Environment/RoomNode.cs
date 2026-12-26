@@ -5,7 +5,9 @@ namespace YNQ
 {
     public class RoomNode : MonoBehaviour
     {
+        [field: SerializeField] public bool CanBeLocked { get; private set; }
         [SerializeField] private RoomNode[] defaultNeighbors;
+        [SerializeField] private ItemNode[] itemNodes;
 
         private readonly HashSet<RoomNode> _neighbors = new();
 

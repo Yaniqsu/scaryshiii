@@ -1,7 +1,6 @@
-using System;
-using FMOD;
 using FMOD.Studio;
 using UnityEngine;
+using YNQ;
 using YNQ.InteractionSystem;
 
 
@@ -21,7 +20,7 @@ public class Door : PhysicsInteractable
     [SerializeField] private float mouseSensitivity = 2f;
 
     [Header("Components")] 
-    [SerializeField] private DoorLock doorLock;
+    [SerializeField] private ALock doorLock;
 
     [Header("Audio")] 
     [SerializeField] private SoundBank soundBank;

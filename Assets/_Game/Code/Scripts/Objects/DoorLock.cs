@@ -1,10 +1,9 @@
 using UnityEngine;
-using YNQ.Dark.InventorySystem;
+using YNQ;
 using YNQ.InteractionSystem;
 
-public class DoorLock : MonoBehaviour, IInteractable
+public class DoorLock : ALock
 {
-    [SerializeField] private string _lockID;
     [SerializeField] private LockKey _keyFront;
     [SerializeField] private LockKey _keyBack;
     [SerializeField] private Transform blockade;
@@ -15,49 +14,40 @@ public class DoorLock : MonoBehaviour, IInteractable
 
     private Collider _collider;
     
-    public InteractionType Type => InteractionType.Short;
-    public InteractionTag Tag => InteractionTag.DoorKey;
+    public override InteractionType Type => InteractionType.Short;
+    public override InteractionTag Tag => InteractionTag.DoorKey;
 
     private void Awake()
     {
         _collider = GetComponent<Collider>();
     }
 
-    public void ToggleLock(bool open)
+    public override void ToggleLock(bool open)
     {
         _keyBack.ForceRotation(open);
         _keyFront.ForceRotation(open);
         MoveBlockade(open ? 0 : 1);
     }
 
-    public void BeginInteraction(InteractionContext context)
+    protected override void OnKeyMatch(InteractionContext context)
     {
-        if (context.Player.TryGetComponent(out InventoryController inventoryController) &&
-            inventoryController.ActiveItem.ItemData.ItemID == _lockID)
-        {
-            inventoryController.DestroyItemInHand();
-            _collider.enabled = false;
-            enabled = false;
-            
-            AudioManager.PlayOneShot(soundBank[insertAudioSound], transform.position);
-            
-            if(Vector3.Dot(transform.forward, context.Player.forward) > 0)
-                _keyFront.gameObject.SetActive(true);
-            else
-                _keyBack.gameObject.SetActive(true);
-        }
-    }
-
-    public void InteractionUpdate(InteractionContext context)
-    {
-    }
-
-    public void EndInteraction()
-    {
+        _collider.enabled = false;
+        enabled = false;
+        
+        AudioManager.PlayOneShot(soundBank[insertAudioSound], transform.position);
+        
+        if(Vector3.Dot(transform.forward, context.Player.forward) > 0)
+            _keyFront.gameObject.SetActive(true);
+        else
+            _keyBack.gameObject.SetActive(true);
     }
 
     public void MoveBlockade(float t)
     {
         blockade.localPosition = Vector3.Lerp(blockadePosMin, blockadePosMax, t);
     }
+
+    public override void InteractionUpdate(InteractionContext context) { }
+
+    public override void EndInteraction() { }
 }
