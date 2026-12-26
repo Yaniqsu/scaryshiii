@@ -200,7 +200,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7055109446598939570, guid: 3940199ca3102c44d8ae0f31b4107728, type: 3}
       propertyPath: m_Range
-      value: 15
+      value: 16
       objectReference: {fileID: 0}
     - target: {fileID: 7055109446598939570, guid: 3940199ca3102c44d8ae0f31b4107728, type: 3}
       propertyPath: m_Color.b

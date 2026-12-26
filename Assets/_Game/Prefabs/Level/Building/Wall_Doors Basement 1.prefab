@@ -213,9 +213,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1232771988517760173, guid: 2532a50690f29d74a902521e37402054, type: 3}
+      propertyPath: m_Size.x
+      value: 0.8
+      objectReference: {fileID: 0}
     - target: {fileID: 1802950733445635231, guid: 2532a50690f29d74a902521e37402054, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3057367788563460968, guid: 2532a50690f29d74a902521e37402054, type: 3}
+      propertyPath: m_Size.x
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 6004769239855097830, guid: 2532a50690f29d74a902521e37402054, type: 3}
       propertyPath: m_IsActive
@@ -223,7 +231,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6582459673512207729, guid: 2532a50690f29d74a902521e37402054, type: 3}
       propertyPath: m_Name
-      value: Wall_Doors Basement
+      value: Wall_Doors Basement 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
