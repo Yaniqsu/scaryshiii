@@ -102,11 +102,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5306704115254368600, guid: c1f3aa4bb30b607488141a78f5df02f8, type: 3}
       propertyPath: m_Name
-      value: Wall Door Left Basement
+      value: Wall Door Left Basement 1
       objectReference: {fileID: 0}
     - target: {fileID: 5318212838674648774, guid: c1f3aa4bb30b607488141a78f5df02f8, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6343288864041677616, guid: c1f3aa4bb30b607488141a78f5df02f8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.00041
+      objectReference: {fileID: 0}
+    - target: {fileID: 6343288864041677616, guid: c1f3aa4bb30b607488141a78f5df02f8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.04106
       objectReference: {fileID: 0}
     - target: {fileID: 7250891663175108994, guid: c1f3aa4bb30b607488141a78f5df02f8, type: 3}
       propertyPath: m_LocalPosition.x

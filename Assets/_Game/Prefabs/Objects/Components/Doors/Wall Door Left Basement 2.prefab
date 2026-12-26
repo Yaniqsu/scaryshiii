@@ -113,6 +113,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6343288864041677616, guid: c1f3aa4bb30b607488141a78f5df02f8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.00001
+      objectReference: {fileID: 0}
+    - target: {fileID: 6343288864041677616, guid: c1f3aa4bb30b607488141a78f5df02f8, type: 3}
       propertyPath: m_LocalPosition.z
       value: 0
       objectReference: {fileID: 0}
@@ -187,6 +191,14 @@ PrefabInstance:
     - target: {fileID: 8298509502430692130, guid: c1f3aa4bb30b607488141a78f5df02f8, type: 3}
       propertyPath: m_Center.z
       value: 1.366286
+      objectReference: {fileID: 0}
+    - target: {fileID: 8523291264597412329, guid: c1f3aa4bb30b607488141a78f5df02f8, type: 3}
+      propertyPath: maxTorque
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8523291264597412329, guid: c1f3aa4bb30b607488141a78f5df02f8, type: 3}
+      propertyPath: mouseSensitivity
+      value: 0.75
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
