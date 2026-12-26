@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2124833673309279401, guid: bb25c0d522ddeba49afcf430629bbd6f, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3039900467034700778, guid: bb25c0d522ddeba49afcf430629bbd6f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -50,7 +54,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3279126605155768774, guid: bb25c0d522ddeba49afcf430629bbd6f, type: 3}
       propertyPath: m_Name
-      value: Rune Lock
+      value: Rune Lock 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4748386189815910471, guid: bb25c0d522ddeba49afcf430629bbd6f, type: 3}
+      propertyPath: lockID
+      value: Rune 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
