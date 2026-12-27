@@ -15,7 +15,7 @@ namespace YNQ
         {
             if(open)
             {
-                lockAnimator.SetTrigger("Play");
+                lockAnimator.SetTrigger("Open");
             }
         }
 

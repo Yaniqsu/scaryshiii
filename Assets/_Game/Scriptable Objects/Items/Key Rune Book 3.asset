@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4402c8385a2fb1c4ea2a73610e1c3923, type: 3}
+  m_Name: Key Rune Book 3
+  m_EditorClassIdentifier: Assembly-CSharp::YNQ.Dark.InventorySystem.ItemData
+  <ItemID>k__BackingField: Rune 3
+  <ItemName>k__BackingField: Key
+  <ItemSprite>k__BackingField: {fileID: 0}
+  <ItemType>k__BackingField: 0
+  <MaterialType>k__BackingField: 1
+  <Behaviour>k__BackingField: {fileID: 11400000, guid: c250796a5a8eec545a0d3e840ecec228, type: 2}
+  <ItemPrefab>k__BackingField: {fileID: 6721467716045091910, guid: 5f8a79e31a2247941ad3031b9c98894c, type: 3}
+  <PickUpSound>k__BackingField:
+    Guid:
+      Data1: -2033227416
+      Data2: 1318684586
+      Data3: -749266795
+      Data4: 473101152
+    Path: event:/Items/Key/Pick Up
